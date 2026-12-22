@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work as its documentation says.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Leave out secrets and private project details.
+        Report a vulnerability through the [security policy](https://github.com/Level5Factory/.github/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened
+      description: Include the exact error message, if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest example that shows it, with invented data.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, language version, and the agent and model if one was involved.

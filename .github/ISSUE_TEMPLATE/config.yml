@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Level5Factory/.github/blob/main/SECURITY.md
+    about: Report it privately. Please do not open an issue with the details.
+  - name: Getting help
+    url: https://github.com/Level5Factory/.github/blob/main/SUPPORT.md
+    about: Where to look, and where to ask.
