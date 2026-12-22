@@ -1,3 +1,9 @@
+# Rules for agents
+
+## Review and merge
+
+Mark a pull request ready when it is finished. In a public repository, Claude then reviews it, and it merges by itself once every check has passed. If it stays open although it was approved, if the workflow could give no review, or in a private repository, use [this command](https://github.com/Level5Factory/agent-infrastructure-operations#review-and-merge). It merges only what a fresh reviewer has approved and what has passed every check. Merge in no other way.
+
 <!-- OPENWIKI:START -->
 
 ## OpenWiki
