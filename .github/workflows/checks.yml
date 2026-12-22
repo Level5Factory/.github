@@ -1,0 +1,14 @@
+# The six kinds of check that automatic merging needs, from the workflows that this organization's repositories share.
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: Level5Factory/agent-infrastructure-operations/.github/workflows/checks.yml@main
