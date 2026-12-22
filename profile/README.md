@@ -1,19 +1,19 @@
 # Level5Factory
 
-Level5Factory works on what AI agents need to do real projects well: a lifecycle to follow, checks on what they say and do, and prompts that make them reason carefully.
+Level5Factory works on what AI agents need to do real projects well: a lifecycle to follow, checks on what they say and do, and tools that keep shared work in order.
 
 | Repository | What it is | Where it stands |
 | --- | --- | --- |
 | [agentic-lifecycle](https://github.com/Level5Factory/agentic-lifecycle) | One lifecycle for projects where agents do the research, the development and the project management. It says who does each step, who decides whether the step is finished, and what happens when it fails. | Usable, and still being refined |
+| [common-agent-infrastructure-operations](https://github.com/Level5Factory/common-agent-infrastructure-operations) | Small tools for repositories where several agents and people work at once: releases, branch clean-up, review and merge, and sharing out the work. | Usable, and still growing |
 | [agent-verifier](https://github.com/Level5Factory/agent-verifier) | Verification and validation for any agent's workflow, against rules chosen in configuration. | Designed, with a roadmap; no code yet |
-| [prompt-engineering](https://github.com/Level5Factory/prompt-engineering) | System prompts for careful reasoning and self-checking, in a full and a compact edition, with the template they are derived from. | Usable as they are |
-| [agent-verifier-packs](https://github.com/Level5Factory/agent-verifier-packs) | Packs of checks for agent-verifier, covering workflows, policies and methods. | Empty so far |
-| [common-agent-infrastructure-operations](https://github.com/Level5Factory/common-agent-infrastructure-operations) | Shared helpers for running agents and the infrastructure around them. | Empty so far |
+
+Three more have only just been set up: [agent-verifier-packs](https://github.com/Level5Factory/agent-verifier-packs) for the checks that agent-verifier runs, [agent-memory](https://github.com/Level5Factory/agent-memory) and [agent-cognition](https://github.com/Level5Factory/agent-cognition).
 
 ## Start here
 
 - **To run a project with agents,** follow the steps in the [agentic-lifecycle README](https://github.com/Level5Factory/agentic-lifecycle#follow-it-in-your-project).
-- **To give an agent a careful reasoning prompt,** take one from [prompt-engineering/generic](https://github.com/Level5Factory/prompt-engineering/tree/main/generic).
+- **To keep a busy repository in order,** pick a tool from [common-agent-infrastructure-operations](https://github.com/Level5Factory/common-agent-infrastructure-operations#readme). Each one works alone.
 - **To see how agent-verifier will work,** read its [architecture](https://github.com/Level5Factory/agent-verifier/blob/main/docs/ARCHITECTURE.md) and [roadmap](https://github.com/Level5Factory/agent-verifier/blob/main/docs/ROADMAP.md).
 
 ## Take part
