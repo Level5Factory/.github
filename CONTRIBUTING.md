@@ -13,7 +13,8 @@ This guide covers every Level5Factory repository that has no `CONTRIBUTING.md` o
 1. Keep each pull request to one change, and link its issue with `Closes #n`.
 2. Run the checks that the repository's `README.md` or `AGENTS.md` lists, and say in the pull request which ones you ran and what they showed.
 3. Update the documentation in the same pull request when behaviour changes.
-4. Never rewrite the default branch: no force-pushes to it.
+4. Keep the pull request a draft until it is finished. In many of these repositories Claude reviews a finished one, and it merges by itself once the review and every check pass. A pull request from a fork waits for a person.
+5. Never rewrite the default branch: no force-pushes to it.
 
 ## What not to include
 
