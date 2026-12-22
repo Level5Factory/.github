@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:e389c44b4b7ca4a4dfa614bcff1dcb9b9e9f753dda84bac4374af531b7f8c501",
+  "pageVersion": "sha256:4074bf84a326cb40b8ebc3396477bd132869606895f5487cc0fbe17080c7a936",
   "claims": [
     {
       "id": "claim_be99508ff723482cbe46abdac7d40af5",
@@ -49,6 +49,16 @@
         {
           "resource": "repo://SUPPORT.md#L3-L7",
           "version": "repo-lines-v1:sha256:ebf31c27078c23f6837874b7924c8064d9cba6c0345f1d032ca13a73844abd2d:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmI5ODY5NjdjN2FjMzZjZDBjZDY3YzQxYTU3NTNmNjAzZWQxZGQ0OTBkODIxNjFiMjY0ODAxMWRhNjZlZmZlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmE2NWY3YWU2NjcwZjM4ZjRlMTYxZTI4ZmMzODc1OTIyMDJmYzAyNmIxMGE2YmQ3NjE2NTczNGYxNjlhZDM3OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODUyN2ViMmUzODIyZDNhMzAxZjVjZWNjMzg2ZDc4OGNmNmFlNzkwMjNkNTg0MTRjNzNiZGNmYmI1Mzk5ZTljZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTQyNGIxNGZhMTE1MzU1NTM1Njg3ZTI0ZjhhZDEyNDE3YWRiMDFlNTQyOGU3MjRjOTg5MDAyZDNkZWRkMDQwYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c1b5ffef4b264ad681188468951fcdaf",
+      "statement": "A repository that has any issue form of its own gets none of the forms here.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L18-L18",
+          "version": "repo-lines-v1:sha256:e1b7cbf6fc5459582ddcd252e3bc2f62dc965bddf70464afecf544fddf5a8650:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTFiN2NiZjZmYzU0NTk1ODJkZGNkMjUyZTNiYzJmNjJkYzk2NWJkZGY3MDQ2NGFmZWNmNTQ0ZmRkZjVhODY1MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTFiN2NiZjZmYzU0NTk1ODJkZGNkMjUyZTNiYzJmNjJkYzk2NWJkZGY3MDQ2NGFmZWNmNTQ0ZmRkZjVhODY1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGIyYzY0M2IwMGU5NWMzZGQxZWQ3ZTk3YmQyOTFhYjkzOGQ4OTkwMDc0ODgwODNmOTAxZDYzNTc3ZjkyMjBlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2ZkNThmMjI3ZGQ4OWEwMWM4NGVmNjFjOWJkYmYxN2VlOGI1MGZhYTg5MjI4ODQyMTcxNmI5M2VjMDkzYzgwYSJ9"
         }
       ]
     },
@@ -123,6 +133,16 @@
       ]
     },
     {
+      "id": "claim_1ee13edab9d343678a7fe77369c7df23",
+      "statement": "The table in profile/README.md is updated when a repository is added, renamed or gets its first content.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L21-L21",
+          "version": "repo-lines-v1:sha256:58bfbf5646cff3f82937e72cd79e15e394668a96f3254752b240c522dcb32ec8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNThiZmJmNTY0NmNmZjNmODI5MzdlNzJjZDc5ZTE1ZTM5NDY2OGE5NmYzMjU0NzUyYjI0MGM1MjJkY2IzMmVjOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNThiZmJmNTY0NmNmZjNmODI5MzdlNzJjZDc5ZTE1ZTM5NDY2OGE5NmYzMjU0NzUyYjI0MGM1MjJkY2IzMmVjOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2E1YzIyZmFiZjExYmZmMjk1MzAwOWU2NWY0NDBmODMxMDU3MzVjODc1MDA3ZWRmNTExNmIwYTM5M2ZiMjExMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGIxZWEwNzQyM2NmMjkwZWY1YzRiYTFlNDg5YWYxMzFjNzBlYmEwNzk4MGVjMzEwZGMxYTA4YjlhOTg1NTIxMCJ9"
+        }
+      ]
+    },
+    {
       "id": "claim_05aafa8bdcbc494fab8bef6c90ef7f7a",
       "statement": "CONTRIBUTING.md says that in many of the repositories Claude reviews a finished pull request, that it merges by itself once the review and every check pass, and that one from a fork waits for a person.",
       "evidence": [
@@ -175,40 +195,10 @@
           "version": "repo-lines-v1:sha256:47d8ed60032a7f0e8fd2a00f3c25e69949b6894a1047283f07f7277f49b75580:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzdiZjg4N2JjZWJlZGZmZDAzMmJlYTg0MzQ3YTU1NjNhZThkNGQxMmZlY2E5OTA0ODllMmFmZjYyNjNmODFkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTExYmUzOTkwZGJmOWRlODVjMjhmM2UzY2MyMTdlZjJiNzk3MmI0NzI3NzYzMmQ5NWE0OTdlNDA1N2JiMTUzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWVhMDM3ODkwOTM4NjAyOGRjNTAzYjJmMmMzNjg2MGMwZDhiZjQ0NjI1ODBhZjQ3ZGZiODg0MmFiZmZjZjlhMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjZjYWRjMmUzNGIzZmE5MGRmZTFjYTU2ODhkOWQ2NDc2YjZjZDA3ODQ1YjRmODRhNTY4MTRhMjBmNmVlMTc1YSJ9"
         }
       ]
-    },
-    {
-      "id": "claim_f00b33ef17284063a699eeb84d817fe3",
-      "statement": "A repository that has an issue form or a config.yml of its own gets nothing from the folder of issue forms here.",
-      "evidence": [
-        {
-          "resource": "repo://README.md#L18-L18",
-          "version": "repo-lines-v1:sha256:3323ec25fa9c907dc3d811dd2293186a2dcbfe6877114c6969cd8e426863db3e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzMyM2VjMjVmYTljOTA3ZGMzZDgxMWRkMjI5MzE4NmEyZGNiZmU2ODc3MTE0YzY5NjljZDhlNDI2ODYzZGIzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzMyM2VjMjVmYTljOTA3ZGMzZDgxMWRkMjI5MzE4NmEyZGNiZmU2ODc3MTE0YzY5NjljZDhlNDI2ODYzZGIzZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGIyYzY0M2IwMGU5NWMzZGQxZWQ3ZTk3YmQyOTFhYjkzOGQ4OTkwMDc0ODgwODNmOTAxZDYzNTc3ZjkyMjBlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzNmOWRiZTRlNTFiZjU2MzkyY2FlOTAyOWFhMzA1ZjEwNjFmOTE0MmQ5ZTVhNmNjODMzOGRkNDk3YWJjNWUxOSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_a3fba761682f4e56a127e5404d277cdb",
-      "statement": "The table in profile/README.md and the sentence below it are updated when a public repository is added, renamed or gets its first content.",
-      "evidence": [
-        {
-          "resource": "repo://README.md#L21-L21",
-          "version": "repo-lines-v1:sha256:261787e7cbf24a3f025d7a810de7aa989baa055bc853b79570ea51da92101537:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjYxNzg3ZTdjYmYyNGEzZjAyNWQ3YTgxMGRlN2FhOTg5YmFhMDU1YmM4NTNiNzk1NzBlYTUxZGE5MjEwMTUzNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjYxNzg3ZTdjYmYyNGEzZjAyNWQ3YTgxMGRlN2FhOTg5YmFhMDU1YmM4NTNiNzk1NzBlYTUxZGE5MjEwMTUzNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWZjMDQ0MzkxZDgwYmE5NTgwNzc2M2UzZTRiZGU1Yzg5NGMwNTUzYTJiYmU4ZTE2ZTRiNTQ1OGQ4NGFhZTIyZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGQ0NjI0ZmQxZDE0Y2Y2ZDI0ZmE0YWJiNjk5MDI0Y2E5MTQzOTI1NDBhMWFiMGUxMGFkNjc5NzcwZTM1ZDNhMCJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_1024be65f64e4262830a34f5806172b3",
-      "statement": "The wiki is generated from the files here, is not edited by hand, and is brought up to date after a change.",
-      "evidence": [
-        {
-          "resource": "repo://README.md#L22-L22",
-          "version": "repo-lines-v1:sha256:cb7294c68c2faaef02e31e7d58012295863de2870f886332b4c3da30f3dc5e53:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2I3Mjk0YzY4YzJmYWFlZjAyZTMxZTdkNTgwMTIyOTU4NjNkZTI4NzBmODg2MzMyYjRjM2RhMzBmM2RjNWU1MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2I3Mjk0YzY4YzJmYWFlZjAyZTMxZTdkNTgwMTIyOTU4NjNkZTI4NzBmODg2MzMyYjRjM2RhMzBmM2RjNWU1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzNmOWRiZTRlNTFiZjU2MzkyY2FlOTAyOWFhMzA1ZjEwNjFmOTE0MmQ5ZTVhNmNjODMzOGRkNDk3YWJjNWUxOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGIxZWEwNzQyM2NmMjkwZWY1YzRiYTFlNDg5YWYxMzFjNzBlYmEwNzk4MGVjMzEwZGMxYTA4YjlhOTg1NTIxMCJ9"
-        }
-      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T13:38:37.538Z"
+    "at": "2026-12-22T13:28:51.522Z"
   }
 }

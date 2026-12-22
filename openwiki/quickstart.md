@@ -9,7 +9,7 @@ links:
     to: concepts-default-files
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T13:38:37.538Z
+    at: 2026-12-22T13:28:51.522Z
 sources:
   - id: openwiki-source-cd9ba4e69e55e460553a85cc
     resource: repo://.github/workflows/checks.yml

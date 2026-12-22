@@ -9,7 +9,7 @@ links:
     to: quickstart
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T13:38:37.538Z
+    at: 2026-12-22T13:28:51.522Z
 sources:
   - id: openwiki-source-7ddd532074a33ef91da2f06e
     resource: repo://.github/ISSUE_TEMPLATE/bug_report.yml
@@ -29,7 +29,7 @@ sources:
     resource: repo://SECURITY.md
   - id: openwiki-source-cde19dd319803f87cdd94078
     resource: repo://SUPPORT.md
-generated: { by: "coding-agent", at: "2026-12-22T13:38:37.538Z" }
+generated: { by: "coding-agent", at: "2026-12-22T13:28:51.522Z" }
 ---
 
 # How a default file works
@@ -78,11 +78,9 @@ Links in the profile and the issue forms have to be full addresses, because GitH
 
 ## What goes out of date
 
-Some lines in these files describe things that live in other repositories, so somebody has to follow a change there by hand. No check notices them.
+Some lines describe things that live in other repositories, so somebody has to follow a change there by hand. No check notices them.
 
 - **The table in `profile/README.md`, and the sentence below it**, when a public repository is added, renamed or gets its first content. The table also says how far each one is.
 - **The links under "Start here" in `profile/README.md`.** Some go to a heading or a file in another repository, and break when it is renamed there.
 - **How a pull request is reviewed and merged**, in `CONTRIBUTING.md`. The shared workflows decide that.
 - **How to see that a repository follows the lifecycle**, also in `CONTRIBUTING.md`. It names the file `lifecycle-adoption.yaml`, which comes from [agentic-lifecycle](https://github.com/Level5Factory/agentic-lifecycle).
-
-This wiki goes out of date too, when a file that it describes changes. The [README](../../README.md) says how it is brought up to date. Do not edit its pages by hand.
