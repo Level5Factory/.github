@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2188f15d01fd17aedaeab8c81b5989eb88114e207cdf731549f3cd0aa466acdd",
+  "claims": [
+    {
+      "id": "claim_feb2c0cfce11438eb884458e02069927",
+      "statement": "The repository holds the organisation's public profile, and the default files for its repositories.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L3-L3",
+          "version": "repo-lines-v1:sha256:40eb67a864d4ddf2be20c4a23eb9fb043c44dfae70b291d5c54cb0d7db219bf8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBlYjY3YTg2NGQ0ZGRmMmJlMjBjNGEyM2ViOWZiMDQzYzQ0ZGZhZTcwYjI5MWQ1YzU0Y2IwZDdkYjIxOWJmOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBlYjY3YTg2NGQ0ZGRmMmJlMjBjNGEyM2ViOWZiMDQzYzQ0ZGZhZTcwYjI5MWQ1YzU0Y2IwZDdkYjIxOWJmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWY4YTRkY2ZlY2UyMDUxOTIyMTM1OGU3NDI4MGZiY2JiOTMwYmQ2MWEwOWVkNTNmZjMzMzRlZGY0N2VjYWVkYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGMzYTJlOGY4YjRiZGZjZTdiZmE0YzU5Njk3ZjJiMmY1NmM0ZDAyNDE5MmI4ZGQ0NGJkMTNkYmNmZDc5MzFkZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3474c5feee8e4570a2e2d4581dddc1ac",
+      "statement": "Both workflows call the shared ones in agent-infrastructure-operations at its main branch.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/checks.yml#L12-L14",
+          "version": "repo-lines-v1:sha256:47f80ea0fd6b2b2a9abda5c813576f1cf77bcf5d5143a28ec2eba8fc9f405954:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTlkODAxNTRlZDQyZmM1Yzc3OWIxMzMxNTc4YjU4Yjg5YzgwMWVhY2U3NGYyNGNkNDhlYjRhMjM1Nzk0MGE5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTk1OWVmZTY0NmRlOWYwMWYyN2E0ZThhMjlmMWNlYWYyMTg1OWQyN2FkNzNmZDA3OWM0YTQxYzc1Mzk0NjhiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmYxZDcwZDcyYmFkMjMxZDQzYzU3NWFjZWY2OTQ2NTgwZTQzOWM4Nzk3OTRlZDJlYTFmNGE0MDM0MDI0NTE3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L11-L20",
+          "version": "repo-lines-v1:sha256:c1540452daf0d0cdf3e151d674b4ea8a08f6d4f46b877591a2c56626f15cea2b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZDgwMTU0ZWQ0MmZjNWM3NzliMTMzMTU3OGI1OGI4OWM4MDFlYWNlNzRmMjRjZDQ4ZWI0YTIzNTc5NDBhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkYjQwM2M4NjNkZGJiY2IwNzBlNTIwNjVhOGI1ZmJkOWQ0OTkwNzg1Y2VmMjk0YzNjNzMwOWNjNTYwNzFkYjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0MjdmNTI0MWI1ZGJmM2RjOGNlZjZkOTMwMDU1NTUyN2Q0OWIyMjRhNmY0ZjdkN2UzMzUxNjZlNDBlOGFkMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMjYzYTdkODg3ZWFjYjA4Y2EwYjI5MjVmMmUxOGY3MjUwMjU0YzdiN2E4MGI5ODc0ZGI0NTY5M2QwZDE4YTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_30beb7ca9a80433b9ffce57ae933a864",
+      "statement": "The checks workflow is set to run on pull requests and on pushes to main.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/checks.yml#L4-L7",
+          "version": "repo-lines-v1:sha256:fbfecf2304feab27170e285408645582d4b51b96a2a8bd73072a96c8628ec8a4:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjBhODYxMTcyZTY0ZGVmN2E1NTAxN2ZlZDc5YzgyMTY4YzA2ZTc5ZGM2ZWE0YjQ4NWIwZmQ3ZjU3MDFjZDE1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzUxNjlhZmY2YmM0NzYxOWZjZDU1ZTZlMDhiNjk2MDhhYTc5OWUxOWI3MDI1ZjhmYjJmOTc4YmY2MjM2NjlmNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2UyNzQyMjRlOTgyODgxZDk4MWI4YWRkZmRkYzk4ODBiMmYxZDA3ODAzMTVkNzBkNWQ1MTkxYzc1Zjk1YTViMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b5ea8393ff80497b839f1e9b5f2d11f1",
+      "statement": "Claude reviews a finished pull request, and it can merge by itself once the review and every check pass. One from a fork waits for a person.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L1-L2",
+          "version": "repo-lines-v1:sha256:0aa7927931f18eec5113e7c12043518db143bd99aa70f1c69270974389d72ef9:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBiMDUzYzEyMjkxYWMzOTg1NmRkYWIyZDRkOGVkNzRhMmRiNWZhMmYwODVhMWJhMzMzOTllMDQ2YzI4M2M1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTc5OTAyZmEwMmVlOGU1MTg3M2Y2ZWM2YzIyYTAxZGE2MTc4ZTdmMjM5MTBlOTdmMDhkYzM4YmFhZmMyODc1ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzE3YmIwOTljNDhjNWZkNjlmM2Q1NDZlOTFjZGI2MWQ3ZDJjOGJhOGM0YjU4NWZkMzEzMGNmMmUwNjRmYWZkNSJ9"
+        },
+        {
+          "resource": "repo://CONTRIBUTING.md#L16-L16",
+          "version": "repo-lines-v1:sha256:5f282211dc33f0471b9e5b5b97830f462b082c3c6e3df39b2cdb52003bec8c29:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWYyODIyMTFkYzMzZjA0NzFiOWU1YjViOTc4MzBmNDYyYjA4MmMzYzZlM2RmMzliMmNkYjUyMDAzYmVjOGMyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWYyODIyMTFkYzMzZjA0NzFiOWU1YjViOTc4MzBmNDYyYjA4MmMzYzZlM2RmMzliMmNkYjUyMDAzYmVjOGMyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjNhOGY4Y2UyNGVhNmUyYTNhZTNlZWVhYTNhYjZmMmNjMWU2YmViOTdkOTJiNzU5YWFmMDFiMTcwNmIwYzdlNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjg3YjQzODA0ZGU0ZTIwYzI4ZDZmZjU0NmM4YWNhODFmZDBjM2Y5OTI2MjQxOTE0NzMxZjQyZTk0OTI5MDlhMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a94a79723bd041f887c00410f2b85d75",
+      "statement": "Review and merge names a check for each of build, types, tests, lint, secrets and security, each beginning with the name of the job in checks.yml.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/checks.yml#L12-L14",
+          "version": "repo-lines-v1:sha256:47f80ea0fd6b2b2a9abda5c813576f1cf77bcf5d5143a28ec2eba8fc9f405954:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTlkODAxNTRlZDQyZmM1Yzc3OWIxMzMxNTc4YjU4Yjg5YzgwMWVhY2U3NGYyNGNkNDhlYjRhMjM1Nzk0MGE5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTk1OWVmZTY0NmRlOWYwMWYyN2E0ZThhMjlmMWNlYWYyMTg1OWQyN2FkNzNmZDA3OWM0YTQxYzc1Mzk0NjhiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmYxZDcwZDcyYmFkMjMxZDQzYzU3NWFjZWY2OTQ2NTgwZTQzOWM4Nzk3OTRlZDJlYTFmNGE0MDM0MDI0NTE3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L21-L28",
+          "version": "repo-lines-v1:sha256:05a46dfd1ef09fde9c391f255770ebb873a74265d1af6fd5dfe54c0fd0109ef5:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTRkNjgwY2RhNzJkNDJkNDg5Mjc0ZDQwOWMzMzIzNDM3NDVhN2FkMjQ0YTZlNmI3MGQ5NWI3ZWZkNzJlMGJhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2M4OGZmNzg4NzQ4MmJlOTFhMjFkYmMyYjQzMjQ3YTk5ZTAzYjcxYTAyNTFjZjRlNzAxM2U4Y2Y0YWE5YTljZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTlkMzk4ZDJhOWVjYjU1OTk2MGI1YjRkMmIzYTkxNDA0NDlhMTkwYjM2ZWEyOTBiMWNkNjUyOGM2NjRkZDIyNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Y0NjkwYWVlNTI2NGFjMDFkNDg0YTVmZjNlY2VlYjA1ODdiZDE4YzhlNTEzYjk3NDJiNWNjYzA1NDIyN2Y1OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ae71957fad954caf8ea37bc4cda55bce",
+      "statement": "A change to a default file reaches every repository that relies on it, so its text has to be true for all of them.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L17-L17",
+          "version": "repo-lines-v1:sha256:f8d3daf228053d936e6c15cadaaca66ad255426f0d1742ec224c29733f0f573e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhkM2RhZjIyODA1M2Q5MzZlNmMxNWNhZGFhY2E2NmFkMjU1NDI2ZjBkMTc0MmVjMjI0YzI5NzMzZjBmNTczZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhkM2RhZjIyODA1M2Q5MzZlNmMxNWNhZGFhY2E2NmFkMjU1NDI2ZjBkMTc0MmVjMjI0YzI5NzMzZjBmNTczZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM3MjJlNzRlMTg1OWNkNDliNGI1YTY3NmQwOWQ2NTkzYTY5N2QwZTE1NDk5MDdiMGQwYmM1OGFiOGJlZDFiNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2E1YzIyZmFiZjExYmZmMjk1MzAwOWU2NWY0NDBmODMxMDU3MzVjODc1MDA3ZWRmNTExNmIwYTM5M2ZiMjExMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fa88bd5728f14f06a7f655ebdcbf5f00",
+      "statement": "CONTRIBUTING.md asks to keep a pull request a draft until it is finished, and says that one from a fork waits for a person.",
+      "evidence": [
+        {
+          "resource": "repo://CONTRIBUTING.md#L16-L16",
+          "version": "repo-lines-v1:sha256:5f282211dc33f0471b9e5b5b97830f462b082c3c6e3df39b2cdb52003bec8c29:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWYyODIyMTFkYzMzZjA0NzFiOWU1YjViOTc4MzBmNDYyYjA4MmMzYzZlM2RmMzliMmNkYjUyMDAzYmVjOGMyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWYyODIyMTFkYzMzZjA0NzFiOWU1YjViOTc4MzBmNDYyYjA4MmMzYzZlM2RmMzliMmNkYjUyMDAzYmVjOGMyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjNhOGY4Y2UyNGVhNmUyYTNhZTNlZWVhYTNhYjZmMmNjMWU2YmViOTdkOTJiNzU5YWFmMDFiMTcwNmIwYzdlNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjg3YjQzODA0ZGU0ZTIwYzI4ZDZmZjU0NmM4YWNhODFmZDBjM2Y5OTI2MjQxOTE0NzMxZjQyZTk0OTI5MDlhMSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:28:51.522Z"
+  }
+}

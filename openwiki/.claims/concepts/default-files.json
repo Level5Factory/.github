@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4074bf84a326cb40b8ebc3396477bd132869606895f5487cc0fbe17080c7a936",
+  "claims": [
+    {
+      "id": "claim_be99508ff723482cbe46abdac7d40af5",
+      "statement": "GitHub shows a default file in every repository that has none of its own.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L3-L3",
+          "version": "repo-lines-v1:sha256:40eb67a864d4ddf2be20c4a23eb9fb043c44dfae70b291d5c54cb0d7db219bf8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBlYjY3YTg2NGQ0ZGRmMmJlMjBjNGEyM2ViOWZiMDQzYzQ0ZGZhZTcwYjI5MWQ1YzU0Y2IwZDdkYjIxOWJmOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBlYjY3YTg2NGQ0ZGRmMmJlMjBjNGEyM2ViOWZiMDQzYzQ0ZGZhZTcwYjI5MWQ1YzU0Y2IwZDdkYjIxOWJmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWY4YTRkY2ZlY2UyMDUxOTIyMTM1OGU3NDI4MGZiY2JiOTMwYmQ2MWEwOWVkNTNmZjMzMzRlZGY0N2VjYWVkYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGMzYTJlOGY4YjRiZGZjZTdiZmE0YzU5Njk3ZjJiMmY1NmM0ZDAyNDE5MmI4ZGQ0NGJkMTNkYmNmZDc5MzFkZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b09d396abc8b45cfb44fb62e98e19b0e",
+      "statement": "A change to a default reaches every repository that relies on it, so what is true for one repository belongs in that repository.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L17-L17",
+          "version": "repo-lines-v1:sha256:f8d3daf228053d936e6c15cadaaca66ad255426f0d1742ec224c29733f0f573e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhkM2RhZjIyODA1M2Q5MzZlNmMxNWNhZGFhY2E2NmFkMjU1NDI2ZjBkMTc0MmVjMjI0YzI5NzMzZjBmNTczZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhkM2RhZjIyODA1M2Q5MzZlNmMxNWNhZGFhY2E2NmFkMjU1NDI2ZjBkMTc0MmVjMjI0YzI5NzMzZjBmNTczZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM3MjJlNzRlMTg1OWNkNDliNGI1YTY3NmQwOWQ2NTkzYTY5N2QwZTE1NDk5MDdiMGQwYmM1OGFiOGJlZDFiNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2E1YzIyZmFiZjExYmZmMjk1MzAwOWU2NWY0NDBmODMxMDU3MzVjODc1MDA3ZWRmNTExNmIwYTM5M2ZiMjExMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c56093b5133f465784bcf12e4ea95b89",
+      "statement": "Where a repository's own README.md or AGENTS.md says something different from CONTRIBUTING.md, the repository wins.",
+      "evidence": [
+        {
+          "resource": "repo://CONTRIBUTING.md#L3-L3",
+          "version": "repo-lines-v1:sha256:ffc8ebc003bc8834b7b0fcd89d60256639ab27fe6bd4fe24d2222df43bd7537b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZjOGViYzAwM2JjODgzNGI3YjBmY2Q4OWQ2MDI1NjYzOWFiMjdmZTZiZDRmZTI0ZDIyMjJkZjQzYmQ3NTM3YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZjOGViYzAwM2JjODgzNGI3YjBmY2Q4OWQ2MDI1NjYzOWFiMjdmZTZiZDRmZTI0ZDIyMjJkZjQzYmQ3NTM3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzM2MjhlOGVhNWE1MjQ4Mjc4NmY2N2FlMDQ2YmRiMTA2NWEwOGU0MzMyZWZkNDRlNmRlNGM3NGI3ODJkMTdmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmRjNDVlNGM3NzUwYmE4MTU3OGEzNTExMjEzMzI2YTA5OTc2ZjM5MmJhYmJlNDZlMDJmNjdkMTZhY2JjMDkzYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1e1f9b3ad8c84cb9bcd903a6267b8afe",
+      "statement": "Fixes for vulnerabilities are made on the default branch, and older releases are covered only where a repository says so.",
+      "evidence": [
+        {
+          "resource": "repo://SECURITY.md#L21-L23",
+          "version": "repo-lines-v1:sha256:c9cc8add387444515190e728aea66eb0226616843a018de4a4d99b6aae7f9e1f:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFlNzQyMjEzNzJlMzQ1MGI1ZTRlMDI4NzgxMTliYzE3OWU0NDFkYjkwMjdkY2VkODNmMmQyYTY4NzA5ZDNlYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU3ZTVmZDBlZmI4NTBmMzNlNmU3MDY0YTdjYmJiOTA3ZjM3Y2JhOTUwYWQyZWVmODg0NTllMzcxOTIwNmQyOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmRkMDY2NDZhNWRlNmQ1OGE1Y2I5MTIxYTUxZjI5NGRhODFhNWU5YjQyYzk3ZDBiOGQ2OTM1OWI0YmUxYzMyYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDYzNGRkYTQ1ZTU4Nzc2MzkxOTAyYThmYmZhZDQ5NzBlMmZmMTE0M2UyMDMwM2E2YzQ0NjAxNzdiODE4NGYxNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dd3c0009576c46f6b466622dcbc92e04",
+      "statement": "SUPPORT.md sends the reader to the README and the issues of the repository that the question is about, and to the issues of this one only if they are not sure which one fits.",
+      "evidence": [
+        {
+          "resource": "repo://SUPPORT.md#L3-L7",
+          "version": "repo-lines-v1:sha256:ebf31c27078c23f6837874b7924c8064d9cba6c0345f1d032ca13a73844abd2d:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmI5ODY5NjdjN2FjMzZjZDBjZDY3YzQxYTU3NTNmNjAzZWQxZGQ0OTBkODIxNjFiMjY0ODAxMWRhNjZlZmZlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmE2NWY3YWU2NjcwZjM4ZjRlMTYxZTI4ZmMzODc1OTIyMDJmYzAyNmIxMGE2YmQ3NjE2NTczNGYxNjlhZDM3OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODUyN2ViMmUzODIyZDNhMzAxZjVjZWNjMzg2ZDc4OGNmNmFlNzkwMjNkNTg0MTRjNzNiZGNmYmI1Mzk5ZTljZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTQyNGIxNGZhMTE1MzU1NTM1Njg3ZTI0ZjhhZDEyNDE3YWRiMDFlNTQyOGU3MjRjOTg5MDAyZDNkZWRkMDQwYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c1b5ffef4b264ad681188468951fcdaf",
+      "statement": "A repository that has any issue form of its own gets none of the forms here.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L18-L18",
+          "version": "repo-lines-v1:sha256:e1b7cbf6fc5459582ddcd252e3bc2f62dc965bddf70464afecf544fddf5a8650:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTFiN2NiZjZmYzU0NTk1ODJkZGNkMjUyZTNiYzJmNjJkYzk2NWJkZGY3MDQ2NGFmZWNmNTQ0ZmRkZjVhODY1MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTFiN2NiZjZmYzU0NTk1ODJkZGNkMjUyZTNiYzJmNjJkYzk2NWJkZGY3MDQ2NGFmZWNmNTQ0ZmRkZjVhODY1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGIyYzY0M2IwMGU5NWMzZGQxZWQ3ZTk3YmQyOTFhYjkzOGQ4OTkwMDc0ODgwODNmOTAxZDYzNTc3ZjkyMjBlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2ZkNThmMjI3ZGQ4OWEwMWM4NGVmNjFjOWJkYmYxN2VlOGI1MGZhYTg5MjI4ODQyMTcxNmI5M2VjMDkzYzgwYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1869aaa0778748fc987d425fa1c52a68",
+      "statement": "Licences cannot be shared as defaults, so each repository needs its own.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L19-L19",
+          "version": "repo-lines-v1:sha256:e8dd6f19ca0f5d15e40b6ccf3bf4c245305d61ce4f8a21742d18267a3374a0fd:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZThkZDZmMTljYTBmNWQxNWU0MGI2Y2NmM2JmNGMyNDUzMDVkNjFjZTRmOGEyMTc0MmQxODI2N2EzMzc0YTBmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZThkZDZmMTljYTBmNWQxNWU0MGI2Y2NmM2JmNGMyNDUzMDVkNjFjZTRmOGEyMTc0MmQxODI2N2EzMzc0YTBmZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzRjZmVmMWY2ODYwYjg2ZTcwMzQyNmY2ZjU4YmE5ZWI1MTk3Y2JlMDdjMmRkMzI3Y2M2NTFhYjU4MTIyZDFlMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjFiZDU5MGQ3ZTRjNTdhZGMxNjY5NmU1NjgxM2ExOWNjMzNlNjQ1NGRiYzhhODQ4Y2YyODQzNjUxMDhkOGVkNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_08d77dc645ae4d29b4586720bdfeb8f9",
+      "statement": "A vulnerability is reported through GitHub's private report, or, where that is not offered, through an issue that only says that there is a security report.",
+      "evidence": [
+        {
+          "resource": "repo://SECURITY.md#L5-L10",
+          "version": "repo-lines-v1:sha256:3e583fd5a39d7cb21d7f62b693c4e87684b4165d7b6743fbbdf037f6ec69a704:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmYxNjM5MGRiNDgxNTIyMDQ3MDUyMGNkNDlmYmE0NDY5ZjNjMzhlZDUwNTFmOWFjOTIyMWU3N2U1MmY0MWZmNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTgxNjdlZWU0OGFlMjhkMDU3OTFiOTgzZTkzMjg4YjlkOWEyZGY3NmViZmEzMWVmMjA3YmRlNDRiY2E2MmQ1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTBmOWI0NjkyYjA1OTMwYmExYTNlOTA1YmMyYTBhNWIyNjU5MGNkYmFiN2NiN2JjZjk4YzE1NTNjNjYxYTlmMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDc0YTFmZTE3MjBkNGFiZTg5Njc0ZGExMGFlZTFiZjNkMjkyMDZkNDBlMmViY2ZlZTNkOTdlYjUzYWI0MjFjZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_945eb35074b04af7b730068c808bbac9",
+      "statement": "A conduct problem is reported through GitHub's Report content, and the maintainers are reached privately through an issue that only asks for a private channel.",
+      "evidence": [
+        {
+          "resource": "repo://CODE_OF_CONDUCT.md#L7-L10",
+          "version": "repo-lines-v1:sha256:ffbe01180b02b0e40e1d1ec19c83614440632e349e9867d8b626d2756cc99351:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQzM2MwMjhmYTI2MmVlMTczMGI5ZDhhZmNmMjMyOGEwY2MyMzAzMzRjOTE1YmM4MDg1YjhmNmM4MGVhNzQwZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNmZDFlOGFiZTQxMDQ3YjkwNzEwZTgxOWNiYThhMWYwYWYxNjhhYzg0OGE2YzNkYWEwYjE0MjAyNWY0MTJhZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWE4ZGEyNGM1OWQ2MWM5ZjkxZDY5NzhlZjEyM2IxYzBjMDIzM2I5YWI5ZWRkY2Q1MzkzMzcyOWQwYWYxNTQzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2UyMjFjMzc2MjJiZGFkNjU2MjA4MmEzZjVkMzY0NjgwMDJiZWNkMDNjYWNiMTU1MmUzMGUwODVhMGZjZWJiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fc40423af71748a888c7c34b9e5becd8",
+      "statement": "The bug report has the label bug and requires what happened, what was expected, the steps, and the version or commit.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/bug_report.yml#L3-L39",
+          "version": "repo-lines-v1:sha256:dda19496731baa60f6815c446368d65e5ac8a02325004b27fc205aea1c724561:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxYjYxY2I3MzlkN2Q3ODY5ODUwODk1OTVjN2NlOGM3YzRkMTgzMzM5Y2IwOWZmM2Y4ZTRlYjY2ZGYxMGQ2ODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2ZDU3MTM4NTIwOTY5YTcxMWQyNWFmNWEzOGI4ZjVkY2Y2ODI1M2JlODQ3MzM4NGIyZTMzMjZlYTJiMzRhZjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFkNTJiNDViYjc0MTQzMzgzYjFjYThjNWZmZDQ4MGY5YjY1YjVkMDUzM2MxNjNlYTkzOWUwMDM5ZDU0OTE5MWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNiMDYwMzYzMDk5ZDhlMmMxNzRlZGZlOTNhNGMwNjdkM2ZhN2QzMzAyYjJkY2M5NjA4ZmNhNWVmN2FmYjBjZDUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_11e866d45ddc4fb19a41fc76a4a48358",
+      "statement": "The change request has the label enhancement and requires only what is needed and why.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/change_request.yml#L3-L27",
+          "version": "repo-lines-v1:sha256:c8e54c3bf7bfe0f03a6dd78077327258cdea4f6c6000484e40735d1c453d9493:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlMDRlMjQ2YWMwZjg2NGViMGEyNDhmNWNlNzQ2NDdhZjg2ZThlNjBiOWI2MjgwMTVjODllYTk4NjBmOWY0YTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkMWYxNTgzNGIwNzJjMTNmYTBjYWJmNDhmZTI1YzcwNzhmMjdjNTVhNWYzMjM2NTU4MjQzZjlmNzJhYzU0Y2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRiYTJhNjA5YzdlYWUyMjhjMjc5OWQzZDAwM2QxNjgyNDRhMDYyMDE2NmRjZTQ3MDMzYTIwYmJkNmU5ODBkNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_db178ffbf3f241f481800b53e98cfce4",
+      "statement": "An issue without a form is allowed, and the page for choosing a form links to SECURITY.md and SUPPORT.md.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/config.yml#L1-L8",
+          "version": "repo-lines-v1:sha256:345f963d9185d5dfbf9540b48aa7580d67d27b4015595b0d2c87498dfe525d10:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTMwNjRlN2JlYTY1OGUwMWU3MThiNDE0ZmJiN2IzYjI0NGYzNjQxMWZlMjVlZTIwNTVjMTUxZjdiNTM0NTQ3YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RlY2YxMmI4YzYzMjQ0N2QzNjY1NDkyZGRjNGQ5NTc2Mzk4Y2U1MzYyNzcwNmMxYjA1NzRhY2VlMTM2ZDZjOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b705e69b4c7245c896a5f9c6746f02b1",
+      "statement": "Links in the profile and the issue forms have to be full addresses, because GitHub shows them outside this repository.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L20-L20",
+          "version": "repo-lines-v1:sha256:f534035bc9753a4352219ae2b75cdeff105c9c76c7ac1e7f3ceb55f20b3a7191:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUzNDAzNWJjOTc1M2E0MzUyMjE5YWUyYjc1Y2RlZmYxMDVjOWM3NmM3YWMxZTdmM2NlYjU1ZjIwYjNhNzE5MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUzNDAzNWJjOTc1M2E0MzUyMjE5YWUyYjc1Y2RlZmYxMDVjOWM3NmM3YWMxZTdmM2NlYjU1ZjIwYjNhNzE5MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTIyMGRlOWY1ZjY5MzFmYzM1YzA2ZTkwYmI4YjFmMWUxZDBjZGEyZWY1MjMzMTEwMWYxYWY3MDVkZjE1NDBhOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzQ0ZWIyNjNiMmU5M2MzOWU0NzAyNjZiZTYxYmNiYWYxYTE5YjU4NzEyY2YwYWNlZjJmN2RmZGIyMjE0YzZiNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1ee13edab9d343678a7fe77369c7df23",
+      "statement": "The table in profile/README.md is updated when a repository is added, renamed or gets its first content.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L21-L21",
+          "version": "repo-lines-v1:sha256:58bfbf5646cff3f82937e72cd79e15e394668a96f3254752b240c522dcb32ec8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNThiZmJmNTY0NmNmZjNmODI5MzdlNzJjZDc5ZTE1ZTM5NDY2OGE5NmYzMjU0NzUyYjI0MGM1MjJkY2IzMmVjOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNThiZmJmNTY0NmNmZjNmODI5MzdlNzJjZDc5ZTE1ZTM5NDY2OGE5NmYzMjU0NzUyYjI0MGM1MjJkY2IzMmVjOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2E1YzIyZmFiZjExYmZmMjk1MzAwOWU2NWY0NDBmODMxMDU3MzVjODc1MDA3ZWRmNTExNmIwYTM5M2ZiMjExMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGIxZWEwNzQyM2NmMjkwZWY1YzRiYTFlNDg5YWYxMzFjNzBlYmEwNzk4MGVjMzEwZGMxYTA4YjlhOTg1NTIxMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_05aafa8bdcbc494fab8bef6c90ef7f7a",
+      "statement": "CONTRIBUTING.md says that in many of the repositories Claude reviews a finished pull request, that it merges by itself once the review and every check pass, and that one from a fork waits for a person.",
+      "evidence": [
+        {
+          "resource": "repo://CONTRIBUTING.md#L16-L16",
+          "version": "repo-lines-v1:sha256:5f282211dc33f0471b9e5b5b97830f462b082c3c6e3df39b2cdb52003bec8c29:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWYyODIyMTFkYzMzZjA0NzFiOWU1YjViOTc4MzBmNDYyYjA4MmMzYzZlM2RmMzliMmNkYjUyMDAzYmVjOGMyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWYyODIyMTFkYzMzZjA0NzFiOWU1YjViOTc4MzBmNDYyYjA4MmMzYzZlM2RmMzliMmNkYjUyMDAzYmVjOGMyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjNhOGY4Y2UyNGVhNmUyYTNhZTNlZWVhYTNhYjZmMmNjMWU2YmViOTdkOTJiNzU5YWFmMDFiMTcwNmIwYzdlNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjg3YjQzODA0ZGU0ZTIwYzI4ZDZmZjU0NmM4YWNhODFmZDBjM2Y5OTI2MjQxOTE0NzMxZjQyZTk0OTI5MDlhMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_62b96f61cbc24ad28880e5fc184d6853",
+      "statement": "CONTRIBUTING.md says that a lifecycle-adoption.yaml, usually in governance/, means that a repository has adopted the lifecycle.",
+      "evidence": [
+        {
+          "resource": "repo://CONTRIBUTING.md#L33-L33",
+          "version": "repo-lines-v1:sha256:8f07043e2c6098677b781089843ed10e72c0c44936b421bab7a959bfc6a8ee10:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYwNzA0M2UyYzYwOTg2NzdiNzgxMDg5ODQzZWQxMGU3MmMwYzQ0OTM2YjQyMWJhYjdhOTU5YmZjNmE4ZWUxMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYwNzA0M2UyYzYwOTg2NzdiNzgxMDg5ODQzZWQxMGU3MmMwYzQ0OTM2YjQyMWJhYjdhOTU5YmZjNmE4ZWUxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGRhNzJhZWVlZDc2ZjNjY2NmYmM0MWNjOWU0MjZjNzFiZjk5NGRjMDNmM2Q2MmVhNTg1ZDQxYWJmOTFmOWYxMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzM5YmUxYmNlMTMzZWY3ZGI5ZmRkODJkOWVkZjIxODdhZGMwYTBlN2U5ZmQ4ZmY1NTM2NjJhZjNiYzk3ZGU3MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c7d8f8a7199042d4a693b6bad5041b82",
+      "statement": "Neither SECURITY.md nor CODE_OF_CONDUCT.md gives an e-mail address.",
+      "evidence": [
+        {
+          "resource": "repo://CODE_OF_CONDUCT.md#L1-L12",
+          "version": "repo-lines-v1:sha256:43451740fa31834cfa43bcb0d95d568aa8982801e8b96ffb8ec3fcba73f18923:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5ODU5MTljZDg5YjI5MGYwMWZjMmMwMGJjMDg1ZTZjNDRkOWIwNzhkNTY0ZDJmYTVkOGZmMjk0ZDJkN2JjYjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmN2Y1YTMwYTJmZThjZWE1MzY1Yjk4NTY1ZGEzMDg0OWJmMDRkYWE3YTZkODM4ZmQ2NmViZDI3ODY1MmI4ZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://SECURITY.md#L1-L27",
+          "version": "repo-lines-v1:sha256:efcd781ff7cefc06f714498c75792858df902bd2fee2d8934b1256291a5db7e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0MTNhN2UzMjdjZjA4NjhlY2RhNmNlZWY0OTFhYmJhODg1Y2E3MDRlNzE0ZTQyOTYyYWFkOGE4NmRmZTQ4YmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1ODE5NjU1NzU2MzlkMjZkY2E1Y2IwNWM3M2ZlNWRlMTEwMmVkZDJlN2VkOTljZjQyNjkxMGJjNjdmOTlmODMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a94f210611744eb6925eb4d6eb6cf080",
+      "statement": "Below its table, the profile names the repositories that have only just been set up.",
+      "evidence": [
+        {
+          "resource": "repo://profile/README.md#L5-L12",
+          "version": "repo-lines-v1:sha256:aba7a3aa860c93eb2172faef113157664d61224adc1d16c75ddc8f557e3c94c8:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGZjMWQ5ZjhkMmFhYWI4ODYxNTU4NWU0NjU0ZGM1MmIzYmRjZWJiYTE0YmRkZWQ0NDU1ZWU0ZTE2ZWU2YzQzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDFlZTFjYTliNDAxNmNlNzdmZjBmODJmMTkzNDI2MzJhOGU2ZGQyYWZhZTdlMDc4ZDc4OTg4OWRlZGIwMzFjNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTFiNGE0YWUyMGNlMjk1MzlhYTBmNDM1YThmMmM5OWZmNzNmYzgzZDI5YTY4MzQyODA3NDFmMTM2NDgwMmYxYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmUzYWFkNTYyZjBkZTRlYTcyNzJmOTk4ZThiZjhmNmVhMTY0YjliOGNlNWZkNjVjZjBjMzQzMTNjYTQ2ZDU5NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d762dc6ca55b406b8e1d82c0a1be2442",
+      "statement": "The links under \"Start here\" in the profile go to headings and files in other repositories.",
+      "evidence": [
+        {
+          "resource": "repo://profile/README.md#L14-L19",
+          "version": "repo-lines-v1:sha256:47d8ed60032a7f0e8fd2a00f3c25e69949b6894a1047283f07f7277f49b75580:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzdiZjg4N2JjZWJlZGZmZDAzMmJlYTg0MzQ3YTU1NjNhZThkNGQxMmZlY2E5OTA0ODllMmFmZjYyNjNmODFkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTExYmUzOTkwZGJmOWRlODVjMjhmM2UzY2MyMTdlZjJiNzk3MmI0NzI3NzYzMmQ5NWE0OTdlNDA1N2JiMTUzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWVhMDM3ODkwOTM4NjAyOGRjNTAzYjJmMmMzNjg2MGMwZDhiZjQ0NjI1ODBhZjQ3ZGZiODg0MmFiZmZjZjlhMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjZjYWRjMmUzNGIzZmE5MGRmZTFjYTU2ODhkOWQ2NDc2YjZjZDA3ODQ1YjRmODRhNTY4MTRhMjBmNmVlMTc1YSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:28:51.522Z"
+  }
+}
