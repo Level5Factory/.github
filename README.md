@@ -15,10 +15,11 @@ Level5Factory's public profile, and the default files for its public repositorie
 ## Changing these files
 
 - A change here reaches every repository that relies on the default, so keep the text true for all of them. What is true for one repository belongs in that repository.
-- A repository replaces a default by adding its own file. If it has any issue form of its own, GitHub uses none of the forms here.
+- A repository replaces a default by adding its own file. If it has an issue form or a `config.yml` of its own, GitHub uses nothing from `.github/ISSUE_TEMPLATE/` here.
 - Licences cannot be shared this way. Each repository needs its own.
 - Use full addresses for links in the profile and the issue forms, because GitHub shows them outside this repository.
-- When a repository is added, renamed or gets its first content, update the table in `profile/README.md`.
+- When a public repository is added, renamed or gets its first content, update the table in `profile/README.md` and the sentence below it.
+- The [wiki](openwiki/quickstart.md) says how a change is checked and merged, and more about each of these points. It is generated from the files here, so do not edit it by hand. After a change, bring it up to date in a pull request of its own. `python3 COMMON/tools/wiki.py begin` starts that and says which statements to look at again, where `COMMON` is a clone of [common-agent-infrastructure-operations](https://github.com/Level5Factory/common-agent-infrastructure-operations). The other steps are in its [guide to the documentation](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/documentation.md).
 
 ## Licence
 
