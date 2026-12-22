@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/concepts/default-files.md": {
+      "pageVersion": "sha256:4074bf84a326cb40b8ebc3396477bd132869606895f5487cc0fbe17080c7a936",
+      "completedBy": "coding-agent",
+      "completedRunId": "1239a40d-8c16-4b39-8dc7-0c48ceb32893",
+      "gitHead": "2731e50119508faed59158d865961a3da8bfa44e",
+      "sourceFingerprint": "sha256:aca4bd48d6efea5867cc14915d7efc85102f9ada7ea87e3fa9b797be817768a8"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:2188f15d01fd17aedaeab8c81b5989eb88114e207cdf731549f3cd0aa466acdd",
+      "completedBy": "coding-agent",
+      "completedRunId": "1239a40d-8c16-4b39-8dc7-0c48ceb32893",
+      "gitHead": "2731e50119508faed59158d865961a3da8bfa44e",
+      "sourceFingerprint": "sha256:aca4bd48d6efea5867cc14915d7efc85102f9ada7ea87e3fa9b797be817768a8"
+    }
+  }
+}
