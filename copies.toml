@@ -1,0 +1,11 @@
+# These files are equal copies from another repository: the general issue forms, and the starting text of a pull request.
+# Change them there. Guide: https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/issue-forms.md
+[forms]
+from = "https://github.com/Level5Factory/common-agent-infrastructure-operations"
+commit = "5690789ae56ce092daafeda3766097e9effb92af"
+files = [
+  ".github/ISSUE_TEMPLATE/bug_report.yml",
+  ".github/ISSUE_TEMPLATE/change_request.yml",
+  ".github/ISSUE_TEMPLATE/question.yml",
+  ".github/pull_request_template.md",
+]
