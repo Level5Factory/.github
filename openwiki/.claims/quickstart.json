@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:07492a6d9e9be3e9af41aff4df72a60f6e65b7f630eab6f976c5d191423fa5b1",
+  "pageVersion": "sha256:de59ccaa8344504cb6493cd9b569708fe54a36ca4dd17e7feca1a8103f968d01",
   "claims": [
     {
       "id": "claim_feb2c0cfce11438eb884458e02069927",
@@ -69,7 +69,7 @@
       "statement": "A change to a default file reaches every repository that relies on it, so its text has to be true for all of them.",
       "evidence": [
         {
-          "resource": "repo://README.md#L17-L17",
+          "resource": "repo://README.md#L18-L18",
           "version": "repo-lines-v1:sha256:f8d3daf228053d936e6c15cadaaca66ad255426f0d1742ec224c29733f0f573e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhkM2RhZjIyODA1M2Q5MzZlNmMxNWNhZGFhY2E2NmFkMjU1NDI2ZjBkMTc0MmVjMjI0YzI5NzMzZjBmNTczZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhkM2RhZjIyODA1M2Q5MzZlNmMxNWNhZGFhY2E2NmFkMjU1NDI2ZjBkMTc0MmVjMjI0YzI5NzMzZjBmNTczZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM3MjJlNzRlMTg1OWNkNDliNGI1YTY3NmQwOWQ2NTkzYTY5N2QwZTE1NDk5MDdiMGQwYmM1OGFiOGJlZDFiNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2E1YzIyZmFiZjExYmZmMjk1MzAwOWU2NWY0NDBmODMxMDU3MzVjODc1MDA3ZWRmNTExNmIwYTM5M2ZiMjExMiJ9"
         }
       ]
@@ -87,6 +87,6 @@
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T13:43:14.949Z"
+    "at": "2026-12-27T14:17:15.426Z"
   }
 }

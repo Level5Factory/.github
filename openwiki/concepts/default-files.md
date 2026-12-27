@@ -9,7 +9,7 @@ links:
     to: quickstart
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T13:43:14.949Z
+    at: 2026-12-27T14:17:15.426Z
 sources:
   - id: openwiki-source-7ddd532074a33ef91da2f06e
     resource: repo://.github/ISSUE_TEMPLATE/bug_report.yml
@@ -17,10 +17,14 @@ sources:
     resource: repo://.github/ISSUE_TEMPLATE/change_request.yml
   - id: openwiki-source-a3ef188491b69d9ba48062e2
     resource: repo://.github/ISSUE_TEMPLATE/config.yml
+  - id: openwiki-source-4c4764c4061be877fa700b04
+    resource: repo://.github/ISSUE_TEMPLATE/question.yml
   - id: openwiki-source-0d5df468a7c16665346e58dc
     resource: repo://CODE_OF_CONDUCT.md
   - id: openwiki-source-f317ee207e1653d2033c81a4
     resource: repo://CONTRIBUTING.md
+  - id: openwiki-source-c2e310931e49c79472073721
+    resource: repo://copies.toml
   - id: openwiki-source-56c0ce6f84d9708500572050
     resource: repo://profile/README.md
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
@@ -34,7 +38,7 @@ generated: { by: "coding-agent", at: "2026-12-22T13:43:14.949Z" }
 
 # How a default file works
 
-`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, the issue forms with their `config.yml`, and the pull request template are defaults. GitHub shows each of them in every repository of the organisation that has none of its own. Nothing is copied, so a change here is a change in all of those repositories. [GitHub's guide](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) has the rules for such files.
+`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, the issue forms with their `config.yml`, and the pull request template are defaults. GitHub shows each of them in every repository of the organisation that has none of its own. GitHub copies nothing, so a change here is a change in all of those repositories. [GitHub's guide](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) has the rules for such files.
 
 The other files are not defaults: the organisation's page in `profile/`, the workflows, and this repository's own `README.md`, `AGENTS.md` and licences. The [quickstart](../quickstart.md) says which file to change for what.
 
@@ -45,6 +49,10 @@ What is true for one repository belongs in that repository. Where they differ, t
 - `CONTRIBUTING.md` says that a repository's own `README.md` or `AGENTS.md` wins.
 - `SECURITY.md` says that fixes are made on the default branch, and that older releases are covered only where a repository says so.
 - `SUPPORT.md` sends the reader to the README and the issues of the repository that the question is about. Only somebody who does not know which one fits is sent to the issues of this one.
+
+## Some are copies themselves
+
+The three issue forms and the starting text of a pull request come from [common-agent-infrastructure-operations](https://github.com/Level5Factory/common-agent-infrastructure-operations). `copies.toml` names each file and the commit that it was taken from. So change them there, and take the new version from there. They name no repository and hold no link, because other repositories have the same copies. `config.yml`, with the links beside the forms, belongs to this repository. The [guide to the forms](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/issue-forms.md) says more.
 
 ## What replaces a default
 
@@ -65,16 +73,17 @@ Everybody can read such an issue. So when you edit either file, keep the request
 
 | Form | Label | What must be filled in |
 | --- | --- | --- |
-| Bug report | `bug` | What happened, what was expected, the steps, and the version or commit |
-| Change request | `enhancement` | What is needed, and why |
+| Report a problem | `bug` | What happened, what was expected, how somebody else can see it, and the version |
+| Suggest a change | `enhancement` | What the person wants to do |
+| Ask a question | `question` | The question |
 
-An issue without a form is allowed too. Both forms, and the pull request template, start with a reminder that the text is public. The page for choosing a form also links to `SECURITY.md` and `SUPPORT.md`.
+An issue without a form is allowed too. Each form, and the starting text of a pull request, reminds the writer that everybody can read it in a public repository. The page for choosing a form also links to `SECURITY.md` and `SUPPORT.md`.
 
-The checks only see whether a form can be read as YAML, not whether GitHub accepts it as a form. So open a form that you changed on GitHub, on your branch, before you mark the pull request ready. GitHub can show there what is wrong with it.
+The checks only see whether a form can be read as YAML, not whether GitHub accepts it as a form. So when you take a new version of a form, open it on GitHub, on your branch, before you mark the pull request ready. GitHub can show there what is wrong with it.
 
 ## Links
 
-Links in the profile and the issue forms have to be full addresses, because GitHub shows them outside this repository. The same would go for a link in the pull request template, because its text becomes part of a pull request in another repository.
+Links in the profile and in the forms' `config.yml` have to be full addresses, because GitHub shows them outside this repository.
 
 ## What goes out of date
 
